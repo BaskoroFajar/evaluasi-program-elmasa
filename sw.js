@@ -1,5 +1,5 @@
 // Naikkan VERSI setiap kali index.html diperbarui agar HP/PC memuat versi terbaru.
-const VERSI = 'elmasa-eval-v2';
+const VERSI = 'elmasa-eval-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
